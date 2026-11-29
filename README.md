@@ -4,7 +4,9 @@
   </a>
 </p>
 
-# FileNotFound — Zero-Trust Temporary File Transfer System
+# FileNotFound
+
+### A ZeroTrust Temporary File Transfer System
 
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.8-blue?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![React](https://img.shields.io/badge/React-19.0-61dafb?logo=react&logoColor=black)](https://react.dev/)
